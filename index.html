@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal CV Online Aprillia Maulida Ardea" />
+  <title>Aprillia Maulida Ardea | Personal CV Online</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Preloader -->
+  <div class="preloader" aria-label="Memuat halaman">
+    <div class="loader-flower"></div>
+  </div>
+
+  <!-- Header / Navbar -->
+  <header class="site-header">
+    <nav class="navbar" aria-label="Navigasi utama">
+      <a href="#home" class="brand" aria-label="Aprillia Maulida Ardea">
+        <span class="brand-mark">A</span>
+        <span>Aradea</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#timeline" class="nav-link">Timeline</a></li>
+        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button class="icon-button" id="themeToggle" type="button" aria-label="Ganti dark atau light mode">🌙</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Buka menu navigasi">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Home Opening -->
+    <section class="welcome-only-hero" id="home">
+      <div class="welcome-bg-orb orb-1"></div>
+      <div class="welcome-bg-orb orb-2"></div>
+      <div class="welcome-bg-orb orb-3"></div>
+
+      <div class="welcome-center">
+        <div class="welcome-icons">
+          <span>&lt;/&gt;</span>
+          <span>🎨</span>
+          <span>💻</span>
+        </div>
+
+        <h1 class="welcome-main-title">
+          Welcome To My
+          <span>Portfolio</span>
+        </h1>
+
+        <div class="welcome-line"></div>
+        <a href="#about" class="welcome-scroll">Scroll to explore ↓</a>
+      </div>
+    </section>
+
+    <!-- About / Profile -->
+    <section class="hero about-hero" id="about">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="eyebrow">✨ Personal CV Online</div>
+
+          <h1>
+            Hi, saya
+            <span class="gradient-text">Aprillia Maulida Ardea</span>
+          </h1>
+
+          <p class="typing-line">
+            <span id="typingText"></span><i class="cursor"></i>
+          </p>
+
+          <p class="hero-description">
+            Mahasiswa Universitas Internasional Semen Indonesia yang antusias dalam dunia
+            desain digital, pengembangan web, dan manajemen proyek kreatif. Saya senang
+            mengubah ide menjadi tampilan yang rapi, interaktif, dan mudah digunakan.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#portfolio">Lihat Portfolio →</a>
+            <a class="btn btn-secondary" href="#contact">Hubungi Saya 💌</a>
+          </div>
+
+          <div class="stats stagger">
+            <article class="stat-card">
+              <div class="stat-number" data-count="3">0</div>
+              <p class="stat-label">Project pilihan</p>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-number" data-count="6">0</div>
+              <p class="stat-label">Skill utama</p>
+            </article>
+
+            <article class="stat-card">
+              <div class="stat-number" data-count="3">0</div>
+              <p class="stat-label">Pengalaman</p>
+            </article>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal" id="parallaxArea">
+          <article class="profile-card" id="profileCard" aria-label="Kartu profil Aprillia">
+            <div class="profile-image-wrap">
+              <img src="assets/images/foto-profil.jpg" alt="Foto Aprillia Maulida Ardea" class="profile-photo" />
+              <div class="profile-badge">Ready to Create ✨</div>
+            </div>
+          </article>
+
+          <div class="chip-stack">
+            <div class="floating-chip chip-1">🎨 UI/UX</div>
+            <div class="floating-chip chip-2">💻 Web Developer</div>
+            <div class="floating-chip chip-3">🌷 Design Grafis</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" aria-labelledby="skills-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Keahlian</span>
+          <h2 id="skills-title">Skill teknis dan soft skill yang saya kembangkan.</h2>
+          <p>
+            Beberapa kemampuan yang saya pelajari dan gunakan dalam proses membuat karya digital,
+            desain, serta project sederhana.
+          </p>
+        </div>
+
+        <div class="skills-layout">
+          <article class="skill-panel glass-card reveal">
+            <div class="skill-item">
+              <div class="skill-top">
+                <span>HTML Semantic</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-bar" data-width="88%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span>CSS Modern</span>
+                <span>86%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-bar" data-width="86%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span>JavaScript</span>
+                <span>78%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-bar" data-width="78%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-top">
+                <span>UI Design</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-bar" data-width="90%"></div>
+              </div>
+            </div>
+          </article>
+
+          <aside class="tag-cloud glass-card stagger" aria-label="Daftar skill lainnya">
+            <span class="skill-tag">💻 HTML</span>
+            <span class="skill-tag">🎨 CSS</span>
+            <span class="skill-tag">⚡ JavaScript</span>
+            <span class="skill-tag">🧩 UI Design</span>
+            <span class="skill-tag">🗣 Public Speaking</span>
+            <span class="skill-tag">🌸 Canva</span>
+            <span class="skill-tag">📐 Figma</span>
+            <span class="skill-tag">🤝 Teamwork</span>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Journey / Timeline -->
+    <section id="timeline" class="journey-section" aria-labelledby="journey-title">
+      <div class="container">
+        <div class="section-heading journey-heading reveal">
+          <span class="section-kicker">Journey</span>
+          <h2 id="journey-title">Perjalanan Pendidikan & Pengalaman</h2>
+          <p>
+            Riwayat pendidikan, pengalaman organisasi, dan project yang membantu saya
+            berkembang dalam desain digital, komunikasi, dan manajemen proyek.
+          </p>
+        </div>
+
+        <div class="journey-wrapper">
+          <div class="journey-line">
+            <span class="journey-progress" id="journeyProgress"></span>
+          </div>
+
+          <article class="journey-item left reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">Education</span>
+                <span class="journey-year-badge">2020</span>
+              </div>
+              <h3>SMP Negeri 1 Karangbinangun</h3>
+              <p>
+                Membangun dasar kedisiplinan, kemampuan akademik, dan kepercayaan diri
+                dalam mengikuti kegiatan sekolah.
+              </p>
+              <div class="journey-tags">
+                <span>Disiplin</span>
+                <span>Akademik</span>
+                <span>Kepercayaan Diri</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-item right reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">Education</span>
+                <span class="journey-year-badge">2021</span>
+              </div>
+              <h3>MAN 1 Lamongan</h3>
+              <p>
+                Mengembangkan kemampuan berpikir kritis, komunikasi, serta pengalaman
+                belajar yang lebih terarah.
+              </p>
+              <div class="journey-tags">
+                <span>Critical Thinking</span>
+                <span>Communication</span>
+                <span>Learning</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-item left reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">Organization</span>
+                <span class="journey-year-badge">2023</span>
+              </div>
+              <h3>PDD Vision Beyond</h3>
+              <p>
+                Berperan dalam dokumentasi dan desain publikasi kegiatan agar visual acara
+                tampil informatif, rapi, dan menarik.
+              </p>
+              <div class="journey-tags">
+                <span>Documentation</span>
+                <span>Design</span>
+                <span>Publication</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-item right reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">University</span>
+                <span class="journey-year-badge">2024</span>
+              </div>
+              <h3>Universitas Internasional Semen Indonesia</h3>
+              <p>
+                Mulai menempuh pendidikan di bidang Sistem Informasi dan memperdalam teknologi,
+                desain digital, pengembangan web, UI/UX, serta manajemen proyek.
+              </p>
+              <div class="journey-tags">
+                <span>Sistem Informasi</span>
+                <span>UI/UX</span>
+                <span>Web Design</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-item left reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">Experience</span>
+                <span class="journey-year-badge">2024</span>
+              </div>
+              <h3>Project Manager Sponsorship ISME</h3>
+              <p>
+                Mengelola alur kerja sponsorship, menyusun kebutuhan sponsor, dan
+                mengoordinasikan tim agar target kegiatan tercapai.
+              </p>
+              <div class="journey-tags">
+                <span>Leadership</span>
+                <span>Sponsorship</span>
+                <span>Teamwork</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="journey-item right reveal">
+            <div class="journey-card">
+              <div class="journey-card-top">
+                <span class="journey-label">Project</span>
+                <span class="journey-year-badge">2025</span>
+              </div>
+              <h3>Creative Content & Event Support</h3>
+              <p>
+                Membantu perencanaan konten, kebutuhan desain, dan koordinasi acara agar
+                kegiatan berjalan rapi serta konsisten secara visual.
+              </p>
+              <div class="journey-tags">
+                <span>Creative</span>
+                <span>Content</span>
+                <span>Event Support</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Showcase -->
+    <section id="portfolio" class="portfolio-showcase" aria-labelledby="portfolio-title">
+      <div class="container">
+        <div class="showcase-heading reveal">
+          <span class="section-kicker">Portfolio Showcase</span>
+          <h2 id="portfolio-title">Explore My Portfolio</h2>
+          <p>
+            Kumpulan project, sertifikat, dan tech stack yang menunjukkan proses belajar,
+            kreativitas, serta kemampuan saya dalam dunia digital.
+          </p>
+        </div>
+
+        <div class="showcase-tabs reveal">
+          <button class="showcase-tab active" type="button" data-tab="projects">
+            &lt;/&gt;
+            <span>Projects</span>
+          </button>
+
+          <button class="showcase-tab" type="button" data-tab="certificates">
+            🏅
+            <span>Certificates</span>
+          </button>
+
+          <button class="showcase-tab" type="button" data-tab="techstack">
+            ⚙️
+            <span>Tech Stack</span>
+          </button>
+        </div>
+
+        <div class="showcase-content">
+          <!-- Projects: gambar dari assets/images/ -->
+          <div class="showcase-pane active" id="projects">
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/project-greenfoot.jpg" alt="Game Sederhana Menggunakan Greenfoot" />
+              </div>
+              <div class="showcase-body">
+                <h3>Game Sederhana Menggunakan Greenfoot</h3>
+                <p>
+                  Game sederhana yang dibuat untuk melatih logika pemrograman,
+                  interaksi objek, dan alur permainan menggunakan Greenfoot.
+                </p>
+              </div>
+            </article>
+
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/project-uiux.jpg" alt="Lomba UI/UX ISME" />
+              </div>
+              <div class="showcase-body">
+                <h3>Lomba UI/UX ISME</h3>
+                <p>
+                  Perancangan desain aplikasi mulai dari ide, user flow, wireframe,
+                  hingga visual design yang menarik dan mudah digunakan.
+                </p>
+              </div>
+            </article>
+
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/project-cv.jpg" alt="Personal CV Online" />
+              </div>
+              <div class="showcase-body">
+                <h3>Personal CV Online</h3>
+                <p>
+                  Website personal portfolio satu halaman yang menampilkan profil,
+                  skill, riwayat, portfolio, dan kontak dengan animasi modern.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Certificates -->
+          <div class="showcase-pane" id="certificates">
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/certificate-uiux.jpg" alt="UI UX Design Certificate" />
+              </div>
+              <div class="showcase-body">
+                <h3>UI/UX Design Certificate</h3>
+                <p>
+                  Sertifikat pembelajaran atau partisipasi dalam bidang UI/UX design,
+                  user research, dan visual interface.
+                </p>
+              </div>
+            </article>
+
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/certificate-web.jpg" alt="Web Development Certificate" />
+              </div>
+              <div class="showcase-body">
+                <h3>Web Development Certificate</h3>
+                <p>
+                  Sertifikat pembelajaran dasar HTML, CSS, JavaScript, dan pembuatan website responsif.
+                </p>
+              </div>
+            </article>
+
+            <article class="showcase-card reveal">
+              <div class="showcase-image project-image">
+                <img src="assets/images/certificate-speaking.jpg" alt="Public Speaking Certificate" />
+              </div>
+              <div class="showcase-body">
+                <h3>Public Speaking Certificate</h3>
+                <p>
+                  Sertifikat yang berkaitan dengan kemampuan komunikasi, presentasi,
+                  dan penyampaian ide secara percaya diri.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <!-- Tech Stack: logo dari assets/images/ -->
+          <div class="showcase-pane" id="techstack">
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-html.png" alt="HTML Logo" />
+              </span>
+              <h3>HTML</h3>
+              <p>Semantic structure</p>
+            </article>
+
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-css.png" alt="CSS Logo" />
+              </span>
+              <h3>CSS</h3>
+              <p>Modern styling</p>
+            </article>
+
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-js.png" alt="JavaScript Logo" />
+              </span>
+              <h3>JavaScript</h3>
+              <p>Interactive website</p>
+            </article>
+
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-figma.png" alt="Figma Logo" />
+              </span>
+              <h3>Figma</h3>
+              <p>UI/UX design</p>
+            </article>
+
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-canva.png" alt="Canva Logo" />
+              </span>
+              <h3>Canva</h3>
+              <p>Visual content</p>
+            </article>
+
+            <article class="tech-card reveal">
+              <span class="tech-icon">
+                <img src="assets/images/logo-github.png" alt="GitHub Logo" />
+              </span>
+              <h3>GitHub</h3>
+              <p>Project repository</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="section-heading reveal">
+          <span class="section-kicker">Kontak</span>
+          <h2 id="contact-title">Mari terhubung dan mulai diskusi ide kreatif.</h2>
+          <p>
+            Form ini memiliki validasi dasar menggunakan JavaScript, sehingga pengguna
+            akan diberi pesan jika data belum sesuai.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="contact-info glass-card reveal">
+            <h3>Informasi Kontak</h3>
+            <p class="contact-lead">
+              Silakan hubungi saya melalui email, Instagram, atau GitHub untuk kolaborasi,
+              tugas, maupun project digital.
+            </p>
+
+            <div class="contact-list">
+              <a class="contact-item" href="mailto:aradea.me@gmail.com">
+                <span class="contact-icon">
+                  <img src="assets/images/logo-email.png" alt="Email Icon" />
+                </span>
+                <span>
+                  <small>Email</small>
+                  <strong>aradea.me@gmail.com</strong>
+                </span>
+              </a>
+
+              <a class="contact-item" href="https://www.instagram.com/jennierubyjen" target="_blank" rel="noopener">
+                <span class="contact-icon">
+                  <img src="assets/images/logo-instagram.png" alt="Instagram Icon" />
+                </span>
+                <span>
+                  <small>Instagram</small>
+                  <strong>@jennierubyjen</strong>
+                </span>
+              </a>
+
+              <a class="contact-item" href="https://github.com/Aradea-hub" target="_blank" rel="noopener">
+                <span class="contact-icon">
+                  <img src="assets/images/logo-github.png" alt="GitHub Icon" />
+                </span>
+                <span>
+                  <small>GitHub</small>
+                  <strong>github.com/Aradea-hub</strong>
+                </span>
+              </a>
+            </div>
+          </aside>
+
+          <form class="contact-form glass-card reveal" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Nama</label>
+                <input type="text" id="name" name="name" placeholder="Masukkan nama Anda" />
+                <small class="error-message" id="nameError"></small>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="nama@email.com" />
+                <small class="error-message" id="emailError"></small>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" placeholder="Tulis pesan singkat di sini"></textarea>
+              <small class="error-message" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Kirim Pesan ✨</button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© <span id="year"></span> Aprillia Maulida Ardea. All rights reserved.</p>
+
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <!-- Bottom Walking Animation -->
+  <div class="bottom-walkers" aria-hidden="true">
+    <div class="walker walker-one">
+      <div class="walker-body">
+        <span class="walker-eye left-eye"></span>
+        <span class="walker-eye right-eye"></span>
+      </div>
+    </div>
+
+    <div class="walker walker-two">
+      <div class="walker-body">
+        <span class="walker-eye left-eye"></span>
+        <span class="walker-eye right-eye"></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="customCursor"></div>
+  <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
